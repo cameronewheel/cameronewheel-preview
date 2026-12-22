@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Results · CamerOnewheel</title>
+    <meta name="description" content="My Onewheel race results for 2026, 2025, and 2024." />
+    <meta name="theme-color" content="#F3F0E8" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/site.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="/">CamerOnewheel</a>
+      <nav class="nav-desktop" aria-label="Primary">
+        <div class="racing is-here">
+          <button class="racing-btn" type="button" aria-expanded="false" aria-controls="racing-menu">Racing</button>
+          <div class="racing-menu" id="racing-menu">
+            <a href="/results" aria-current="page">Results</a>
+            <a href="/events">Where I'm racing</a>
+          </div>
+        </div>
+        <a href="/garage">Garage</a>
+        <a href="/gear">Gear</a>
+        <a href="/watch">Watch</a>
+        <a href="/sponsors">Work with me</a>
+      </nav>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </header>
+    <div class="site-menu" id="site-menu" hidden>
+      <nav aria-label="Menu">
+        <a href="/results" aria-current="page">Results</a>
+        <a href="/events">Where I'm racing</a>
+        <a href="/garage">Garage</a>
+        <a href="/gear">Gear</a>
+        <a href="/watch">Watch</a>
+        <a href="/sponsors">Work with me</a>
+        <a href="/links">Links</a>
+        <a href="/contact">Contact</a>
+      </nav>
+    </div>
+    <main id="main" class="page">
+      <p class="kicker">Racing</p>
+      <h1>Results</h1>
+      <p class="lede">These are my finishes. Pick a year. The list underneath is the whole season.</p>
+      <p style="margin-top:0.8rem"><a class="text-link" href="#results-list">Skip map / View results</a></p>
+
+      <div class="map-layout" id="map-panel">
+        <div class="map-stage" id="map-stage">
+          <svg id="season-map" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Season map">
+            <image href="/media/map/atlas.jpg" x="0" y="0" width="1600" height="900"></image>
+            <path class="route" d=""></path>
+            <path class="traveled" d=""></path>
+            <g id="map-van">
+              <image href="/media/map/van.png" x="-28" y="-28" width="56" height="56"></image>
+            </g>
+          </svg>
+          <div id="map-pins"></div>
+        </div>
+        <div class="map-detail" id="map-detail">
+          <p class="kicker">Start</p>
+          <h2>Orange County, California</h2>
+        </div>
+        <div class="map-controls">
+          <div class="year-row" id="year-row" role="group" aria-label="Season">
+            <button type="button" data-year="2026" aria-pressed="true">2026</button>
+            <button type="button" data-year="2025" aria-pressed="false">2025</button>
+            <button type="button" data-year="2024" aria-pressed="false">2024</button>
+          </div>
+          <div class="transport" role="group" aria-label="Playback">
+            <button type="button" id="map-play" aria-pressed="false">Play</button>
+            <button type="button" id="map-pause" disabled>Pause</button>
+            <button type="button" id="map-stop" disabled>Stop</button>
+          </div>
+          <div class="stop-row" id="stop-row" role="group" aria-label="Stops"></div>
+          <a class="text-link" href="#results-list">View results</a>
+        </div>
+        <p id="map-status" class="visually-hidden" aria-live="polite"></p>
+      </div>
+
+      <div class="results-list" id="results-list">
+        <h2 id="season-2026" tabindex="-1">2026</h2>
+
+        <article class="stop" id="nwef-2026" data-year="2026" data-leg="4" data-venue="nwef">
+          <p class="kicker">Veneta, Oregon</p>
+          <h3>Northwest Electric Fest</h3>
+          <ul class="finishes">
+            <li><b>1st</b> H2H · 8:47.130</li>
+          </ul>
+          <figure class="stop-still">
+            <img src="/media/v8z0MGeXS0E.jpg" alt="Still from the Northwest Electric Fest 2026 recap." width="1280" height="720" />
+            <figcaption><a href="https://www.youtube.com/watch?v=v8z0MGeXS0E">Race recap</a></figcaption>
+          </figure>
+        </article>
+
+        <article class="stop" id="butte-2026" data-year="2026">
+          <h3>Battle at the Butte</h3>
+          <ul class="finishes">
+            <li><b>1st</b> H2H Open</li>
+            <li><b>4th</b> H2H ORL · GTS XL</li>
+            <li><b>DNF</b> Mass start</li>
+          </ul>
+          <p class="story">H2H on an injured knee. It was hurting Sunday. Mass start DNF.</p>
+        </article>
+
+        <article class="stop" id="sns-2026" data-year="2026" data-leg="3" data-venue="sns">
+          <p class="kicker">Wilseyville, California</p>
+          <h3>Seek n Shred</h3>
+          <ul class="finishes">
+            <li><b>1st</b> H2H</li>
+            <li><b>1st</b> Mass start</li>
+          </ul>
+          <figure class="stop-still">
+            <img src="/media/2c4U_y2GYak.jpg" alt="Still from the Seek n Shred 2026 recap." width="1280" height="720" />
+            <figcaption><a href="https://www.youtube.com/watch?v=2c4U_y2GYak">Race recap</a></figcaption>
+          </figure>
+        </article>
+
+        <article class="stop" id="ds-2026" data-year="2026" data-leg="2" data-venue="ds">
+          <p class="kicker">Eureka Springs, Arkansas</p>
+          <h3>Dirtsurferz · The Great Passion Play</h3>
+          <ul class="finishes">
+            <li><b>6th</b> Enduro</li>
+            <li><b>2nd</b> Mass start · Excursion</li>
+          </ul>
+          <p class="story">Night before Passion Play. Woke up limping. Splinted it and raced anyway.</p>
+          <figure class="stop-still">
+            <img src="/media/SSpqDuUjUmw.jpg" alt="Still from the Passion Play mass start recap." width="1280" height="720" />
+            <figcaption><a href="https://www.youtube.com/watch?v=SSpqDuUjUmw">Race recap</a></figcaption>
+          </figure>
+        </article>
+
+        <article class="stop" id="lir-2026" data-year="2026" data-leg="1" data-venue="lir">
+          <p class="kicker">Boulder City, Nevada</p>
+          <h3>Let It Ride 5</h3>
+          <ul class="finishes">
+            <li><b>DNF</b> H2H</li>
+          </ul>
+          <p class="story">Tried not to overshoot it. Broke the board and myself. Weekend over.</p>
+          <figure class="stop-still">
+            <img src="/media/Eou97LlMafM.jpg" alt="Still from the Let It Ride 5 recap." width="1280" height="720" />
+            <figcaption><a href="https://www.youtube.com/watch?v=Eou97LlMafM">Race recap</a></figcaption>
+          </figure>
+        </article>
+
+        <h2 id="season-2025" tabindex="-1">2025</h2>
+
+        <article class="stop" id="circuit-2025" data-year="2025">
+          <h3>Dirtsurferz Enduro Circuit</h3>
+          <ul class="finishes">
+            <li><b>3rd</b> Overall · 10th + 2nd + 2nd</li>
+          </ul>
+        </article>
+
+        <article class="stop" id="turkey-2025" data-year="2025" data-leg="7" data-venue="turkey">
+          <p class="kicker">Tulsa, Oklahoma</p>
+          <h3>Turkey Mountain and Bomb Cellar</h3>
+          <ul class="finishes">
+            <li><b>2nd</b> Dirtsurferz Turkey Mountain · Enduro</li>
+            <li><b>1st</b> Bomb Cellar Showdown · Unlimited run</li>
+          </ul>
+        </article>
+
+        <article class="stop" id="winman-2025" data-year="2025" data-leg="6" data-venue="winman">
+          <p class="kicker">Winchester, Wisconsin</p>
+          <h3>Winman × Dirtsurferz</h3>
+          <ul class="finishes">
+            <li><b>2nd</b> Enduro</li>
+          </ul>
+          <p class="story">BTG Pioneer prototype. Winman tire. Same 134V Hypercore MTE setup otherwise.</p>
+        </article>
+
+        <article class="stop" id="nwef-2025" data-year="2025" data-leg="5" data-venue="nwef">
+          <p class="kicker">Veneta, Oregon</p>
+          <h3>Northwest Electric Fest</h3>
+          <ul class="finishes">
+            <li><b>1st</b> H2H</li>
+          </ul>
+          <figure class="stop-still">
+            <img src="/media/yLwPZKs5NPI.jpg" alt="Still from the Northwest Electric Fest 2025 recap." width="1280" height="720" />
+            <figcaption><a href="https://www.youtube.com/watch?v=yLwPZKs5NPI">Race recap</a></figcaption>
+          </figure>
+        </article>
+
+        <article class="stop" id="sns-2025" data-year="2025" data-leg="4" data-venue="sns">
+          <p class="kicker">Wilseyville, California</p>
+          <h3>Seek n Shred</h3>
+        </article>
+
+        <article class="stop" id="ds-2025" data-year="2025" data-leg="3" data-venue="ds">
+          <p class="kicker">Eureka Springs, Arkansas</p>
+          <h3>Dirtsurferz · The Great Passion Play</h3>
+          <ul class="finishes">
+            <li><b>10th</b> Enduro</li>
+            <li>Mass start</li>
+          </ul>
+        </article>
+
+        <article class="stop" id="lir-2025" data-year="2025" data-leg="2" data-venue="lir">
+          <p class="kicker">Boulder City, Nevada</p>
+          <h3>Let It Ride 4</h3>
+          <ul class="finishes">
+            <li><b>10th</b> H2H</li>
+            <li><b>4th</b> Mass start · flat tire</li>
+          </ul>
+          <p class="story">5" Hypercore MTE Pioneer. Poutz footholds, express from Vincent a few days before Let It Ride 4.</p>
+        </article>
+
+        <article class="stop" id="wfw-2025" data-year="2025" data-leg="1" data-venue="wfw">
+          <p class="kicker">Pauma Valley, California</p>
+          <h3>Wheel Fun Weekend 4.5</h3>
+          <p class="story">First month on footholds. 5" MTE Hypercore Pioneer, Joe hooks.</p>
+        </article>
+
+        <h2 id="season-2024" tabindex="-1">2024</h2>
+
+        <article class="stop" id="amped-2024" data-year="2024" data-leg="1" data-venue="amped">
+          <p class="kicker">Bentonville, Arkansas</p>
+          <h3>Amped Electric Games</h3>
+          <p class="story">Underground finals. Board broke the first practice day. I rode a borrowed GT, slowly, behind the fast guys.</p>
+        </article>
+
+        <p class="fine" style="margin-top:1.4rem">These are my finishes, not a league table. Full standings are on <a href="https://usaflt.com/news/cameron-patecell-racer-profile">USA FLT</a>.</p>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <strong>CamerOnewheel</strong>
+      <p class="meta">Cameron Patecell. Orange County, California.</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/results">Results</a>
+        <a href="/events">Where I'm racing</a>
+        <a href="/garage">Garage</a>
+        <a href="/gear">Gear</a>
+        <a href="/watch">Watch</a>
+        <a href="/sponsors">Work with me</a>
+        <a href="/links">Links</a>
+        <a href="/contact">Contact</a>
+      </nav>
+    </footer>
+    <script src="/js/nav.js"></script>
+    <script src="/js/results.js"></script>
+  </body>
+</html>

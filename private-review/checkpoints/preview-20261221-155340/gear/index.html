@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gear · CamerOnewheel</title>
+    <meta name="description" content="The kit I race in, the trail setup, and what I wear when I'm just riding. Shop links are labeled." />
+    <meta name="theme-color" content="#F3F0E8" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/site.css" />
+    <noscript>
+      <style>
+        [data-setup][hidden] { display: revert !important; }
+      </style>
+    </noscript>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="/">CamerOnewheel</a>
+      <nav class="nav-desktop" aria-label="Primary">
+        <div class="racing">
+          <button class="racing-btn" type="button" aria-expanded="false" aria-controls="racing-menu">Racing</button>
+          <div class="racing-menu" id="racing-menu">
+            <a href="/results">Results</a>
+            <a href="/events">Where I'm racing</a>
+          </div>
+        </div>
+        <a href="/garage">Garage</a>
+        <a href="/gear" aria-current="page">Gear</a>
+        <a href="/watch">Watch</a>
+        <a href="/sponsors">Work with me</a>
+      </nav>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </header>
+    <div class="site-menu" id="site-menu" hidden>
+      <nav aria-label="Menu">
+        <a href="/results">Results</a>
+        <a href="/events">Where I'm racing</a>
+        <a href="/garage">Garage</a>
+        <a href="/gear" aria-current="page">Gear</a>
+        <a href="/watch">Watch</a>
+        <a href="/sponsors">Work with me</a>
+        <a href="/links">Links</a>
+        <a href="/contact">Contact</a>
+      </nav>
+    </div>
+    <main id="main" class="page" >
+      <p class="kicker">Gear</p>
+      <h1>What I wear</h1>
+      <p class="lede">Race, trail, and casual are three different packs. The list is the whole pack.</p>
+      <p class="fine" style="margin-top:0.7rem">I may earn a commission if you buy through these links.</p>
+
+      <div id="gear-root">
+        <div class="gear-switch" role="group" aria-label="Setup">
+          <button type="button" data-setup-btn="race" aria-pressed="true">Race</button>
+          <button type="button" data-setup-btn="trail" aria-pressed="false">Trail</button>
+          <button type="button" data-setup-btn="casual" aria-pressed="false">Casual</button>
+        </div>
+
+        <div class="kit-layout">
+          <div>
+            <section data-setup="race">
+              <p class="setup-note">Bionic, D3O jacket, hardshell, and neck, plus the layers I don't take off.</p>
+
+              <article class="gear-item" id="item-neck" data-item="neck" data-name="Neck protector" data-photo="/media/gear/neckb.jpg">
+                <h2><button class="item-pick" type="button" data-item-btn="neck">Neck protector</button></h2>
+                <img class="inline-photo" src="/media/gear/neckb.jpg" alt="Neck protector" />
+                <p class="note">Race days.</p>
+                <p class="buy"><a href="https://amzn.to/3PM3dX4" rel="sponsored noreferrer">Shop the neck protector on Amazon</a></p>
+                <p class="fine">As an Amazon Associate I earn from qualifying purchases.</p>
+              </article>
+
+              <article class="gear-item" id="item-race-main" data-item="main" data-name="Alpinestars Bionic Plus" data-photo="/media/gear/main.jpg">
+                <h2><button class="item-pick" type="button" data-item-btn="main">Alpinestars Bionic Plus</button></h2>
+                <img class="inline-photo" src="/media/gear/main.jpg" alt="Alpinestars Bionic Plus" />
+                <p class="note">Main protection. For races I add a lightweight D3O Level 2 jacket under it for extra elbows, shoulders, and back.</p>
+                <p class="buy"><a href="https://amzn.to/4ocAAz5" rel="sponsored noreferrer">Shop Alpinestars Bionic Plus on Amazon</a></p>
+                <p class="fine">As an Amazon Associate I earn from qualifying purchases.</p>
+              </article>
+
+              <article class="gear-item" id="item-jacket" data-item="jacket" data-name="D3O jacket" data-photo="/media/gear/jacket.jpg">
+                <h2><button class="item-pick" type="button" data-item-btn="jacket">D3O jacket</button></h2>
+                <img class="inline-photo" src="/media/gear/jacket.jpg" alt="D3O jacket" />
+                <p class="note">Under the Alpinestars on race day. Pads swapped for better D3O after it ran too hot.</p>
+                <p class="buy"><a href="https://amzn.to/3SlLOVO" rel="sponsored noreferrer">Shop the D3O jacket on Amazon</a></p>
+                <p class="fine">As an Amazon Associate I earn from qualifying purchases.</p>
+              </article>
+
+              <article class="gear-item" id="item-race-football" data-item="football" data-name="Football padded shirt" data-photo="/media/gear/football.jpg">
+                <h2><button class="item-pick" type="button" data-item-btn="football">Football padded shirt</button></h2>
+                <img class="inline-photo" src="/media/gear/football.jpg" alt="Football padded shirt" />
+                <p class="note">Compression base. Always on under the Bionic.</p>
+                <p class="buy"><a href="https://amzn.to/43H5TZg" rel="sponsored noreferrer">Shop the football padded shirt on Amazon</a></p>
+                <p class="fine">As an Amazon Associate I earn from qualifying purchases.</p>
+              </article>
+
+              <article class="gear-item" id="item-race-kidney" data-item="kidney" data-name="Fox Titan kidney belt" data-photo="/media/gear/kidney.jpg">
+                <h2><button class="item-pick" type="button" data-item-btn="kidney">Fox Titan kidney belt</button></h2>
+                <img class="inline-photo" src="/media/gear/kidney.jpg" alt="Fox Titan kidney belt" />
+                <p class="note">Over the jacket hem.</p>
+                <p class="buy"><a href="https://amzn.to/4e9QDZH" rel="sponsored noreferrer">Shop the Fox Titan kidney belt on Amazon</a></p>
+                <p class="fine">As an Amazon Associate I earn from qualifying purchases.</p>
+              </article>
+
+              <article class="gear-item" id="item-race-hips" data-item="hips" data-name="Hip pads">
+                <h2><button class="item-pick" type="button" data-item-btn="hips">Hip pads</button></h2>
+                <p class="note">Favorite pair. Always on.</p>
+                <p class="buy"><a href="https://amzn.to/4rVBSz6" rel="sponsored noreferrer">Shop the hip pads on Amazon</a></p>
+                <p class="fine">As an Amazon Associate I earn from qualifying purchases.</p>
+              </article>
+
+              <article class="gear-item" id="item-race-shell" data-item="race-shell" data-name="Hardshell second layer" data-photo="/media/gear/race-shell.jpg">
+                <h2><button class="item-pick" type="button" data-item-btn="race-shell">Hardshell second layer</button></h2>
+                <img class="inline-photo" src="/media/gear/race-shell.jpg" alt="Hardshell hip and tailbone layer" />
+                <p class="note">Second layer for races. Saved me many times.</p>
+                <p class="buy"><a href="https://amzn.to/4qBeINa" rel="sponsored noreferrer">Shop the hardshell on Amazon</a></p>
+                <p class="fine">As an Amazon Associate I earn from qualifying purchases.</p>
+              </article>
+
+              <article class="gear-item" id="item-scoyco" data-item="scoyco" data-name="Scoyco hardshell" data-photo="/media/gear/scoyco.jpg">
+                <h2><button class="item-pick" type="button" data-item-btn="scoyco">Scoyco hardshell</button></h2>
+                <img class="inline-photo" src="/media/gear/scoyco.jpg" alt="Scoyco hardshell knee and shin guards" />
+                <p class="note">Knees and elbows combo for race day.</p>
+                <p class="buy"><a href="https://amzn.to/4aqkuLy" rel="sponsored noreferrer">Shop Scoyco hardshell on Amazon</a></p>
+                <p class="fine">As an Amazon Associate I earn from qualifying purchases.</p>
+              </article>
+
+              <article class="gear-item" id="item-race-d3o-knees" data-item="d3o-knees" data-name="D3O knees" data-photo="/media/gear/d3o-knees.jpg">
+                <h2><button class="item-pick" type="button" data-item-btn="d3o-knees">D3O knees</button></h2>
+                <img class="inline-photo" src="/media/gear/d3o-knees.jpg" alt="D3O knee pads" />
+                <p class="note">Thick high-impact. Under the Scoyco on race day.</p>
+                <p class="buy"><a href="https://amzn.to/4re4kvP" rel="sponsored noreferrer">Shop the D3O knees on Amazon</a></p>
+                <p class="fine">As an Amazon Associate I earn from qualifying purchases.</p>
+              </article>
+
+              <article class="gear-item" id="item-race-sleeves" data-item="sleeves" data-name="Knee compression sleeves">
+                <h2><button class="item-pick" type="button" data-item-btn="sleeves">Knee compression sleeves</button></h2>
+                <p class="note">I never ride without them.</p>
+                <p class="buy"><a href="https://amzn.to/4coM1hp" rel="sponsored noreferrer">Shop the knee sleeves on Amazon</a></p>
+                <p class="fine">As an Amazon Associate I earn from qualifying purchases.</p>
+              </article>
+
+              <article class="gear-item" id="item-race-t2" data-item="t2" data-name="Active Ankle T2" data-photo="/media/gear/t2.jpg">
+                <h2><button class="item-pick" type="button" data-item-btn="t2">Active Ankle T2</button></h2>
+                <img class="inline-photo" src="/media/gear/t2.jpg" alt="Active Ankle T2 brace" />
+                <p class="note">Main ankle brace.</p>
+                <p class="buy"><a href="https://amzn.to/3QGV7PO" rel="sponsored noreferrer">Shop the Active Ankle T2 on Amazon</a></p>
+                <p class="fine">As an Amazon Associate I earn from qualifying purchases.</p>
+              </article>
+
+              <article class="gear-item" id="item-race-landed" data-item="landed" data-name="Landed High" data-photo="/media/gear/landed.jpg">
+                <h2><button class="item-pick" type="button" data-item-btn="landed">Landed High</button></h2>
+                <img class="inline-photo" src="/media/gear/landed.jpg" alt="Landed High shoes" />
+                <p class="note">What I race in.</p>
+                <p class="buy"><a href="https://landedfootwear.com/?ref=bhwwspfs" rel="sponsored noreferrer">Shop Landed</a></p>
+                <p class="fine">I may earn a commission if you buy through these links. No discount.</p>
+              </article>
+            </section>
+
+            <section data-setup="trail" hidden>
+              <p class="setup-note">Bionic, football shirt, Demon elbows, kidney belt, hips, D3O knees, sleeves, braces, and Landed.</p>
+
+              <article class="gear-item" id="item-trail-main" data-item="main" data-name="Alpinestars Bionic Plus" data-photo="/media/gear/main.jpg">
+                <h2><button class="item-pick" type="button" data-item-btn="main">Alpinestars Bionic Plus</button></h2>
+                <img class="inline-photo" src="/media/gear/main.jpg" alt="Alpinestars Bionic Plus" />
+                <p class="note">Main protection.</p>
+                <p class="buy"><a href="https://amzn.to/4ocAAz5" rel="sponsored noreferrer">Shop Alpinestars Bionic Plus on Amazon</a></p>
+                <p class="fine">As an Amazon Associate I earn from qualifying purchases.</p>
+              </article>
+
+              <article class="gear-item" id="item-trail-football" data-item="football" data-name="Football padded shirt" data-photo="/media/gear/football.jpg">
+                <h2><button class="item-pick" type="button" data-item-btn="football">Football padded shirt</button></h2>
+                <img class="inline-photo" src="/media/gear/football.jpg" alt="Football padded shirt" />
+                <p class="note">Compression base. Always on under the Bionic.</p>
+                <p class="buy"><a href="https://amzn.to/43H5TZg" rel="sponsored noreferrer">Shop the football padded shirt on Amazon</a></p>
+                <p class="fine">As an Amazon Associate I earn from qualifying purchases.</p>
+              </article>
+
+              <article class="gear-item" id="item-demon" data-item="demon" data-name="Demon D3O elbows" data-photo="/media/gear/demon.jpg">
+                <h2><button class="item-pick" type="button" data-item-btn="demon">Demon D3O elbows</button></h2>
+                <img class="inline-photo" src="/media/gear/demon.jpg" alt="Demon D3O elbow pads" />
+                <p class="note">Thickest D3O elbows I've found. Varies with the day's elbow setup.</p>
+                <p class="buy"><a href="https://amzn.to/4awaAIn" rel="sponsored noreferrer">Shop Demon D3O elbows on Amazon</a></p>
+                <p class="fine">As an Amazon Associate I earn from qualifying purchases.</p>
+              </article>
+
+              <article class="gear-item" id="item-trail-kidney" data-item="kidney" data-name="Fox Titan kidney belt" data-photo="/media/gear/kidney.jpg">
+                <h2><button class="item-pick" type="button" data-item-btn="kidney">Fox Titan kidney belt</button></h2>
+                <img class="inline-photo" src="/media/gear/kidney.jpg" alt="Fox Titan kidney belt" />
+                <p class="note">Over the Bionic.</p>
+                <p class="buy"><a href="https://amzn.to/4e9QDZH" rel="sponsored noreferrer">Shop the Fox Titan kidney belt on Amazon</a></p>
+                <p class="fine">As an Amazon Associate I earn from qualifying purchases.</p>
+              </article>
+
+              <article class="gear-item" id="item-trail-hips" data-item="hips" data-name="Hip pads">
+                <h2><button class="item-pick" type="button" data-item-btn="hips">Hip pads</button></h2>
+                <p class="note">Favorite pair. Always on.</p>
+                <p class="buy"><a href="https://amzn.to/4rVBSz6" rel="sponsored noreferrer">Shop the hip pads on Amazon</a></p>
+                <p class="fine">As an Amazon Associate I earn from qualifying purchases.</p>
+              </article>
+
+              <article class="gear-item" id="item-trail-d3o-knees" data-item="d3o-knees" data-name="D3O knees" data-photo="/media/gear/d3o-knees.jpg">
+                <h2><button class="item-pick" type="button" data-item-btn="d3o-knees">D3O knees</button></h2>
+                <img class="inline-photo" src="/media/gear/d3o-knees.jpg" alt="D3O knee pads" />
+                <p class="note">Thick high-impact. The knee I trail in.</p>
+                <p class="buy"><a href="https://amzn.to/4re4kvP" rel="sponsored noreferrer">Shop the D3O knees on Amazon</a></p>
+                <p class="fine">As an Amazon Associate I earn from qualifying purchases.</p>
+              </article>
+
+              <article class="gear-item" id="item-trail-sleeves" data-item="sleeves" data-name="Knee compression sleeves">
+                <h2><button class="item-pick" type="button" data-item-btn="sleeves">Knee compression sleeves</button></h2>
+                <p class="note">I never ride without them.</p>
+                <p class="buy"><a href="https://amzn.to/4coM1hp" rel="sponsored noreferrer">Shop the knee sleeves on Amazon</a></p>
+                <p class="fine">As an Amazon Associate I earn from qualifying purchases.</p>
+              </article>
+
+              <article class="gear-item" id="item-trail-t2" data-item="t2" data-name="Active Ankle T2" data-photo="/media/gear/t2.jpg">
+                <h2><button class="item-pick" type="button" data-item-btn="t2">Active Ankle T2</button></h2>
+                <img class="inline-photo" src="/media/gear/t2.jpg" alt="Active Ankle T2 brace" />
+                <p class="note">Main ankle brace.</p>
+                <p class="buy"><a href="https://amzn.to/3QGV7PO" rel="sponsored noreferrer">Shop the Active Ankle T2 on Amazon</a></p>
+                <p class="fine">As an Amazon Associate I earn from qualifying purchases.</p>
+              </article>
+
+              <article class="gear-item" id="item-trail-landed" data-item="landed" data-name="Landed High" data-photo="/media/gear/landed.jpg">
+                <h2><button class="item-pick" type="button" data-item-btn="landed">Landed High</button></h2>
+                <img class="inline-photo" src="/media/gear/landed.jpg" alt="Landed High shoes" />
+                <p class="note">What I ride in.</p>
+                <p class="buy"><a href="https://landedfootwear.com/?ref=bhwwspfs" rel="sponsored noreferrer">Shop Landed</a></p>
+                <p class="fine">I may earn a commission if you buy through these links. No discount.</p>
+              </article>
+            </section>
+
+            <section data-setup="casual" hidden>
+              <p class="setup-note">Shirt, hips, sleeves, braces, Landed.</p>
+
+              <article class="gear-item" id="item-casual-football" data-item="football" data-name="Football padded shirt" data-photo="/media/gear/football.jpg">
+                <h2><button class="item-pick" type="button" data-item-btn="football">Football padded shirt</button></h2>
+                <img class="inline-photo" src="/media/gear/football.jpg" alt="Football padded shirt" />
+                <p class="note">The padded shirt. That is the top.</p>
+                <p class="buy"><a href="https://amzn.to/43H5TZg" rel="sponsored noreferrer">Shop the football padded shirt on Amazon</a></p>
+                <p class="fine">As an Amazon Associate I earn from qualifying purchases.</p>
+              </article>
+
+              <article class="gear-item" id="item-casual-hips" data-item="hips" data-name="Hip pads">
+                <h2><button class="item-pick" type="button" data-item-btn="hips">Hip pads</button></h2>
+                <p class="note">Favorite pair. Always on.</p>
+                <p class="buy"><a href="https://amzn.to/4rVBSz6" rel="sponsored noreferrer">Shop the hip pads on Amazon</a></p>
+                <p class="fine">As an Amazon Associate I earn from qualifying purchases.</p>
+              </article>
+
+              <article class="gear-item" id="item-casual-sleeves" data-item="sleeves" data-name="Knee compression sleeves">
+                <h2><button class="item-pick" type="button" data-item-btn="sleeves">Knee compression sleeves</button></h2>
+                <p class="note">I never ride without them.</p>
+                <p class="buy"><a href="https://amzn.to/4coM1hp" rel="sponsored noreferrer">Shop the knee sleeves on Amazon</a></p>
+                <p class="fine">As an Amazon Associate I earn from qualifying purchases.</p>
+              </article>
+
+              <article class="gear-item" id="item-casual-t2" data-item="t2" data-name="Active Ankle T2" data-photo="/media/gear/t2.jpg">
+                <h2><button class="item-pick" type="button" data-item-btn="t2">Active Ankle T2</button></h2>
+                <img class="inline-photo" src="/media/gear/t2.jpg" alt="Active Ankle T2 brace" />
+                <p class="note">Main ankle brace.</p>
+                <p class="buy"><a href="https://amzn.to/3QGV7PO" rel="sponsored noreferrer">Shop the Active Ankle T2 on Amazon</a></p>
+                <p class="fine">As an Amazon Associate I earn from qualifying purchases.</p>
+              </article>
+
+              <article class="gear-item" id="item-ankle-nice" data-item="ankle-nice" data-name="Foot-specific ankle brace">
+                <h2><button class="item-pick" type="button" data-item-btn="ankle-nice">Foot-specific ankle brace</button></h2>
+                <p class="note">Foot-specific version when I want the nicer pair.</p>
+                <p class="buy"><a href="https://amzn.to/4v7MPzm" rel="sponsored noreferrer">Shop the foot-specific ankle brace on Amazon</a></p>
+                <p class="fine">As an Amazon Associate I earn from qualifying purchases.</p>
+              </article>
+
+              <article class="gear-item" id="item-casual-landed" data-item="landed" data-name="Landed High" data-photo="/media/gear/landed.jpg">
+                <h2><button class="item-pick" type="button" data-item-btn="landed">Landed High</button></h2>
+                <img class="inline-photo" src="/media/gear/landed.jpg" alt="Landed High shoes" />
+                <p class="note">What I ride in.</p>
+                <p class="buy"><a href="https://landedfootwear.com/?ref=bhwwspfs" rel="sponsored noreferrer">Shop Landed</a></p>
+                <p class="fine">I may earn a commission if you buy through these links. No discount.</p>
+              </article>
+            </section>
+          </div>
+          <div class="gear-visual" id="gear-visual">
+            <div class="kit-stage" id="kit-stage" aria-label="Kit figure"></div>
+            <div class="kit-modes" id="kit-modes" role="group" aria-label="Kit view">
+              <button type="button" data-mode="worn" aria-pressed="true">Worn</button>
+              <button type="button" data-mode="explode" aria-pressed="false">Taken apart</button>
+            </div>
+            <p class="fine kit-help">Tap a piece on the figure, or use the list. The list is the whole pack.</p>
+          </div>
+        </div>
+
+        <section class="code-block" data-copy id="float-life">
+          <h2>The Float Life</h2>
+          <p>Tires, rails, pads, bumpers. Stoke Team affiliate.</p>
+          <p style="margin-top:0.6rem">Code <span class="code" data-copy-text>CAMERONEWHEEL</span> is 5% off.</p>
+          <p><button class="copy-btn" type="button" data-copy-btn>Copy</button></p>
+          <p data-copy-status role="status" aria-live="polite"></p>
+          <p class="buy"><a href="https://thefloatlife.com/CAMERONEWHEEL" rel="sponsored noreferrer">Shop The Float Life</a></p>
+          <p class="fine">I may earn a commission if you buy through these links.</p>
+        </section>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <strong>CamerOnewheel</strong>
+      <p class="meta">Cameron Patecell. Orange County, California.</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/results">Results</a>
+        <a href="/events">Where I'm racing</a>
+        <a href="/garage">Garage</a>
+        <a href="/gear">Gear</a>
+        <a href="/watch">Watch</a>
+        <a href="/sponsors">Work with me</a>
+        <a href="/links">Links</a>
+        <a href="/contact">Contact</a>
+      </nav>
+    </footer>
+    <script src="/js/nav.js"></script>
+    <script src="/js/gear.js"></script>
+    <script src="/js/copy.js"></script>
+  </body>
+</html>

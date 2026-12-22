@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+# Keep private-review in repo (user requested full push)
